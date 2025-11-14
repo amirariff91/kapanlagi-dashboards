@@ -100,6 +100,7 @@ export default function MonthlyDashboard() {
                 />
               </div>
               <TrendChart
+                title="Monthly Traffic Trend"
                 data={trafficHistory}
                 type="area"
                 color="#FF4500"
@@ -164,6 +165,7 @@ export default function MonthlyDashboard() {
                 />
               </div>
               <TrendChart
+                title="Domain Growth"
                 data={referringDomainsHistory}
                 type="line"
                 color="#3b82f6"
